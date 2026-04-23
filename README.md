@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi, I'm Keyur 👋
 
 💻 Software Engineer with 2+ year experience
