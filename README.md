@@ -17,8 +17,7 @@
 * Secure order creation & backend validation
 * Designed scalable APIs for real-world usage
 
-👉 https://github.com/yourusername/tripme
-
+👉 https://www.tripmeglobal.com/
 ---
 
 ### 💳 Payment & Payout System (Razorpay Integration)
@@ -51,14 +50,14 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername\&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=keyur155\&show_icons=true)
 
 ---
 
 ## 📫 Connect with Me
 
-* LinkedIn: https://linkedin.com/in/yourprofile
-* Email: [your@email.com](mailto:your@email.com)
+* LinkedIn: www.linkedin.com/in/keyur-sathwara-094203218
+* Email: [sathwarakeyur990@email.com](mailto:your@email.com)
 
 ---
 
@@ -67,6 +66,7 @@
 * Advanced backend architecture
 * Scalable system design
 * Performance optimization
+  
 
 
 <!--
